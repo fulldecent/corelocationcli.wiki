@@ -1,6 +1,8 @@
-If you are using Casper (popular for high school computer administration), here is another approach to get GPS location of the remote computer. It matches Wifi SSID addresses against the Google browser location API.
+If you are using Casper (popular for high school computer administration), here is another approach to get GPS location of the remote computer put into an Extension Attribute. It matches Wifi SSID addresses against the Google browser location API.
 
 Source: https://www.jamf.com/jamf-nation/discussions/12300/nice-little-scripts-to-scope-to-stolen-computers
+
+Caveat: this solution relies on the Google Maps API, which may require licensing to use en masse.
 
 Thank you to Jay Duff for bringing this to our attention.
 
